@@ -1,0 +1,1390 @@
+[
+    {
+        "id": "02166459b9eae082",
+        "type": "tab",
+        "label": "Note Station",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "930d3b57ff37d8ec",
+        "type": "group",
+        "z": "02166459b9eae082",
+        "name": "Note Station TODO & Note LIST",
+        "style": {
+            "label": true,
+            "fill": "#dbcbe7"
+        },
+        "nodes": [
+            "2f1d1af8fbb77c26",
+            "17dcb81a879f1f81",
+            "23cb0445b0f0e8a4",
+            "e38c454bb8a8abd2",
+            "bad77441510642ea",
+            "938e8b240f00da46",
+            "efba5c988f5faaec",
+            "dafde306180f4c30",
+            "c089147212211b22",
+            "78d4f1c28ceb9de3",
+            "090bd0d2ad2f8de9",
+            "a1cb29b74d6c3679",
+            "7461b08d49a1be13",
+            "672eb94621e20634",
+            "0441bea9a105c2ba",
+            "1b7c8438a8be2967",
+            "8f6fa1986a83d2ac",
+            "3fae958982c88619",
+            "ca5e205c88e26bdd",
+            "6dafc555a9c9f6e2",
+            "4fce3d9533a09a8c",
+            "49d3a12357f19d82",
+            "990baed0857a088a",
+            "a5ee1c559692c237",
+            "ee7469a1b8405fd8",
+            "af49eef713fcdeca",
+            "2febb5ebd804c104",
+            "f967c8466cdc5da7",
+            "6f8ffa4e40491765",
+            "7f0b319ad0dfc6ea",
+            "6ace160ba7fe549f",
+            "336be093146a4aa5",
+            "2df62f7d54893545",
+            "4a8b1840178d289c",
+            "761b5b3590f581f6",
+            "e8347951c353adbd",
+            "38dd69622f8281fc",
+            "d36446fc06e786e9",
+            "b8d0d3734a4d4b03",
+            "a5c59c06d2cf2a41",
+            "2ba23ce46d0bf685",
+            "167127025b77492f",
+            "5d9ce85fa88366fa",
+            "d9afb2c5c931dc9d",
+            "66b5a42214e32ca6",
+            "969a450d71cb1feb",
+            "605b86d0e5236bcf",
+            "1b2be314576577c6",
+            "c47a2472b9fe9e8e",
+            "a3f40877072bcc21",
+            "b14de789b35d7e8e",
+            "584902aabdb06add",
+            "c7f6aa3c8140883e",
+            "3f087c68362ae787",
+            "09552ea0edc75e14",
+            "c2ae3ba8e273d563",
+            "7f2298c53856311a",
+            "94bbb51a3d938c79",
+            "5d1b592f3b6d8030",
+            "1da32b96673b3a02",
+            "d1bc4faa632bcae7",
+            "df4301a0b48002b9"
+        ],
+        "x": 74,
+        "y": 139,
+        "w": 1432,
+        "h": 522
+    },
+    {
+        "id": "7461b08d49a1be13",
+        "type": "junction",
+        "z": "02166459b9eae082",
+        "g": "930d3b57ff37d8ec",
+        "x": 210,
+        "y": 400,
+        "wires": [
+            [
+                "23cb0445b0f0e8a4"
+            ]
+        ]
+    },
+    {
+        "id": "672eb94621e20634",
+        "type": "junction",
+        "z": "02166459b9eae082",
+        "g": "930d3b57ff37d8ec",
+        "x": 1380,
+        "y": 200,
+        "wires": [
+            [
+                "c089147212211b22",
+                "78d4f1c28ceb9de3"
+            ]
+        ]
+    },
+    {
+        "id": "761b5b3590f581f6",
+        "type": "junction",
+        "z": "02166459b9eae082",
+        "g": "930d3b57ff37d8ec",
+        "x": 800,
+        "y": 300,
+        "wires": [
+            [
+                "336be093146a4aa5",
+                "2df62f7d54893545"
+            ]
+        ]
+    },
+    {
+        "id": "167127025b77492f",
+        "type": "junction",
+        "z": "02166459b9eae082",
+        "g": "930d3b57ff37d8ec",
+        "x": 290,
+        "y": 500,
+        "wires": [
+            [
+                "a5c59c06d2cf2a41",
+                "8f6fa1986a83d2ac"
+            ]
+        ]
+    },
+    {
+        "id": "605b86d0e5236bcf",
+        "type": "junction",
+        "z": "02166459b9eae082",
+        "g": "930d3b57ff37d8ec",
+        "x": 800,
+        "y": 400,
+        "wires": [
+            [
+                "d9afb2c5c931dc9d",
+                "66b5a42214e32ca6"
+            ]
+        ]
+    },
+    {
+        "id": "1b2be314576577c6",
+        "type": "junction",
+        "z": "02166459b9eae082",
+        "g": "930d3b57ff37d8ec",
+        "x": 1380,
+        "y": 240,
+        "wires": [
+            [
+                "1b7c8438a8be2967"
+            ]
+        ]
+    },
+    {
+        "id": "09552ea0edc75e14",
+        "type": "junction",
+        "z": "02166459b9eae082",
+        "g": "930d3b57ff37d8ec",
+        "x": 1290,
+        "y": 320,
+        "wires": [
+            [
+                "584902aabdb06add",
+                "c7f6aa3c8140883e"
+            ]
+        ]
+    },
+    {
+        "id": "df4301a0b48002b9",
+        "type": "junction",
+        "z": "02166459b9eae082",
+        "g": "930d3b57ff37d8ec",
+        "x": 710,
+        "y": 520,
+        "wires": [
+            [
+                "5d1b592f3b6d8030",
+                "1da32b96673b3a02"
+            ]
+        ]
+    },
+    {
+        "id": "2f1d1af8fbb77c26",
+        "type": "function",
+        "z": "02166459b9eae082",
+        "g": "930d3b57ff37d8ec",
+        "name": "Username & Password",
+        "func": "let nodeUserUser1 = \"User1\";     // Enter Username here\nlet nodePasswordUser1 = \"PW-User1\"; // Enter Password here\n\nlet nodeUserUser2 = \"User2\";     // Enter Username here\nlet nodePasswordUser2 = \"PW-User2\"; // Enter Password here\n\nlet nodeUserDefault = \"SharedUser\";     // Enter Username here\nlet nodePasswordDefault = \"PW-SharedUser\"; // Enter Password here\n\n\nif(nodeUserUser1!==\"\"){\n    global.get(\"module\").settingsSetValue(\"nodeUserUser1\", nodeUserUser1);\n}\n\nif(nodePasswordUser1!==\"\"){\n    global.get(\"module\").settingsSetValue(\"nodePasswordUser1\", nodePasswordUser1);\n}\n\n\nif(nodeUserUser2!==\"\"){\n    global.get(\"module\").settingsSetValue(\"nodeUserUser2\", nodeUserUser2);\n}\n\nif (nodePasswordUser2 !==\"\"){\n    global.get(\"module\").settingsSetValue(\"nodePasswordUser2\", nodePasswordUser2);\n}\n\nif (nodeUserDefault !==\"\"){\n    global.get(\"module\").settingsSetValue(\"nodeUserDefault\", nodeUserDefault);\n}\n\nif (nodePasswordDefault !==\"\"){\n    global.get(\"module\").settingsSetValue(\"nodePasswordDefault\", nodePasswordDefault);\n}\n\n/*\n// Uncomment to delete keys:\nglobal.get(\"module\").settingsSetValue(\"nodeUser\", null);\nglobal.get(\"module\").settingsSetValue(\"nodePassword\", null);\n\n\nglobal.get(\"module\").settingsSetValue(\"nodeUserUser1\", null);\nglobal.get(\"module\").settingsSetValue(\"nodePasswordUser1\", null);\n\nglobal.get(\"module\").settingsSetValue(\"nodeUserUser2\", null);\nglobal.get(\"module\").settingsSetValue(\"nodePasswordUser2\", null);\n\nglobal.get(\"module\").settingsSetValue(\"nodeUserDefault\", null);\nglobal.get(\"module\").settingsSetValue(\"nodePasswordDefault\", null);\n*/",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 280,
+        "y": 620,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "17dcb81a879f1f81",
+        "type": "inject",
+        "z": "02166459b9eae082",
+        "g": "930d3b57ff37d8ec",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": true,
+        "onceDelay": "10",
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 135,
+        "y": 620,
+        "wires": [
+            [
+                "2f1d1af8fbb77c26"
+            ]
+        ],
+        "l": false
+    },
+    {
+        "id": "23cb0445b0f0e8a4",
+        "type": "function",
+        "z": "02166459b9eae082",
+        "g": "930d3b57ff37d8ec",
+        "name": "Prepare Get token",
+        "func": "msg.tts_text = msg.payload.text;\n\nmsg.tts_confidence = msg.payload.confidence; \nmsg.tts_time = msg.payload.time; \n\nlet nodeUser;\nlet nodePassword;\n\n//check for User1 Notes\nconst wordsToFindUser1 = [\"User1 s\", \"User1s\", \"User1\", \"seine\" ];\n//Create a regular expression pattern (case-insensitive, global)\nconst regexUser1 = new RegExp(wordsToFindUser1.join(\"|\"), \"gi\"); // \"gi\" für global und case-insensitive\n\n//check for User2 Notes\nconst wordsToFindUser2 = [\"User2\", \"User2s\", \"User2 s\", \"ihre\"];\n//Create a regular expression pattern (case-insensitive, global)\nconst regexUser2 = new RegExp(wordsToFindUser2.join(\"|\"), \"gi\"); // \"gi\" für global und case-insensitive\n\nlet isToDo = false;\n\n//get the right User for the Notes\nif (regexUser1.test(msg.tts_text)) {\n\n    nodeUser = global.get(\"module\").settingsGetValue(\"nodeUserUser1\");\n    nodePassword = global.get(\"module\").settingsGetValue(\"nodePasswordUser1\");\n\n    //Replace all words found with empty string\n    msg.tts_text = msg.tts_text.replace(regexUser1, \" \");\n\n    isToDo = true;\n\n} else if (regexUser2.test(msg.tts_text)) {\n\n    nodeUser = global.get(\"module\").settingsGetValue(\"nodeUserUser2\");\n    nodePassword = global.get(\"module\").settingsGetValue(\"nodePasswordUser2\");\n\n    //Replace all words found with empty string\n    msg.tts_text = msg.tts_text.replace(regexUser2, \" \");\n\n    isToDo = true;\n\n} else {\n\n    nodeUser = global.get(\"module\").settingsGetValue(\"nodeUserDefault\");\n    nodePassword = global.get(\"module\").settingsGetValue(\"nodePasswordDefault\");\n\n}\n\n\nif (!nodeUser || nodeUser.length === 0 || !nodePassword || nodePassword.length === 0) {\n    msg.tts_text = \"Node Station User or Password not set, skipping [\"+msg.tts_text+\"]\";\n    node.warn(msg.tts_text);\n    return [null, null, msg];\n}\n\nmsg.payload = ` -L -X POST 'http://192.168.1.141:5000/webapi/entry.cgi' \\\\\n     -H 'Content-Type: application/x-www-form-urlencoded' \\\\\n     -d 'api=SYNO.API.Auth' \\\\\n     -d 'version=3' \\\\\n     -d 'method=login' \\\\\n     -d 'account=${nodeUser}' \\\\\n     -d 'passwd=${nodePassword}' \\\\\n     -d 'session=NoteStation' \\\\\n     -d 'format=sid' \\\\\n     -d '&enable_syno_token=yes' ` ;\n\n\nif(isToDo == true){\n\n    msg.nodeUser = nodeUser;\n\n    return [null, msg, null];\n    \n\n} else {\n\n    return [msg, null, null];\n\n}\n\n\n",
+        "outputs": 3,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 235,
+        "y": 400,
+        "wires": [
+            [
+                "e38c454bb8a8abd2"
+            ],
+            [
+                "6dafc555a9c9f6e2"
+            ],
+            [
+                "167127025b77492f"
+            ]
+        ],
+        "outputLabels": [
+            "continue",
+            "keys are not set",
+            ""
+        ],
+        "l": false
+    },
+    {
+        "id": "e38c454bb8a8abd2",
+        "type": "exec",
+        "z": "02166459b9eae082",
+        "g": "930d3b57ff37d8ec",
+        "command": "curl",
+        "addpay": "payload",
+        "append": "",
+        "useSpawn": "false",
+        "timer": "",
+        "winHide": false,
+        "oldrc": false,
+        "name": "Get token for Notes",
+        "x": 365,
+        "y": 220,
+        "wires": [
+            [
+                "bad77441510642ea"
+            ],
+            [
+                "b8d0d3734a4d4b03"
+            ],
+            [
+                "b8d0d3734a4d4b03"
+            ]
+        ],
+        "l": false
+    },
+    {
+        "id": "bad77441510642ea",
+        "type": "json",
+        "z": "02166459b9eae082",
+        "g": "930d3b57ff37d8ec",
+        "name": "",
+        "property": "payload",
+        "action": "",
+        "pretty": false,
+        "x": 425,
+        "y": 220,
+        "wires": [
+            [
+                "938e8b240f00da46"
+            ]
+        ],
+        "l": false
+    },
+    {
+        "id": "938e8b240f00da46",
+        "type": "function",
+        "z": "02166459b9eae082",
+        "g": "930d3b57ff37d8ec",
+        "name": "get list of notes",
+        "func": "msg.sid         = msg.payload.data.sid;\nmsg.synotoken   = msg.payload.data.synotoken;\n\n//get list of notes\nlet param = ` -ksL -X POST 'http://192.168.1.141:5000/webapi/entry.cgi' \\\\\n        -H 'X-SYNO-TOKEN: ${msg.synotoken}' \\\\\n        -H 'Content-Type: application/x-www-form-urlencoded' \\\\\n        -d 'api=SYNO.NoteStation.Note' \\\\\n        -d 'version=1' \\\\\n        -d 'method=list' \\\\\n        -d '_sid=${msg.sid}' `;\n\nmsg.payload = param;\n\nreturn msg;\n\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 485,
+        "y": 220,
+        "wires": [
+            [
+                "990baed0857a088a"
+            ]
+        ],
+        "l": false
+    },
+    {
+        "id": "efba5c988f5faaec",
+        "type": "exec",
+        "z": "02166459b9eae082",
+        "g": "930d3b57ff37d8ec",
+        "command": "curl",
+        "addpay": "payload",
+        "append": "",
+        "useSpawn": "false",
+        "timer": "",
+        "winHide": false,
+        "oldrc": false,
+        "name": "Add task",
+        "x": 765,
+        "y": 420,
+        "wires": [
+            [
+                "605b86d0e5236bcf",
+                "6f8ffa4e40491765"
+            ],
+            [
+                "6f8ffa4e40491765"
+            ],
+            [
+                "6f8ffa4e40491765"
+            ]
+        ],
+        "l": false
+    },
+    {
+        "id": "dafde306180f4c30",
+        "type": "mqtt out",
+        "z": "02166459b9eae082",
+        "g": "930d3b57ff37d8ec",
+        "name": "textCaptured to Watch",
+        "topic": "hermes/asr/textCaptured",
+        "qos": "",
+        "retain": "",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "f96ab142.d8bab8",
+        "x": 1465,
+        "y": 180,
+        "wires": [],
+        "l": false
+    },
+    {
+        "id": "c089147212211b22",
+        "type": "function",
+        "z": "02166459b9eae082",
+        "g": "930d3b57ff37d8ec",
+        "name": "Prepare",
+        "func": "msg.payload = {\"text\": \"text\", \"likelihood\": 0, \"seconds\": 0, \"siteId\": \"unkown\", \"sessionId\": \"fake\", \"wakewordId\": null, \"asrTokens\": [[]], \"lang\": null};\nmsg.payload.text = msg.tts_text;\nmsg.payload.likelihood = msg.tts_confidence;\nmsg.payload.seconds = msg.tts_time;\nmsg.payload.siteId = msg.siteId;\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1415,
+        "y": 180,
+        "wires": [
+            [
+                "dafde306180f4c30"
+            ]
+        ],
+        "l": false
+    },
+    {
+        "id": "78d4f1c28ceb9de3",
+        "type": "function",
+        "z": "02166459b9eae082",
+        "g": "930d3b57ff37d8ec",
+        "name": "Say 'adding to-do'",
+        "func": "var module = global.get(\"module\");\nlet language = module.settingsGetValue(\"msgLang\");\nlet siteId = msg.siteId;\n\n\nmsg.payload = {\n    text: msg.tts_text_clear + \" wurde \" + msg.title + \" hinzugefügt.\" , //askingMsg,\n    siteId: siteId,\n    lang: language\n};\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1415,
+        "y": 220,
+        "wires": [
+            [
+                "090bd0d2ad2f8de9"
+            ]
+        ],
+        "l": false
+    },
+    {
+        "id": "090bd0d2ad2f8de9",
+        "type": "link out",
+        "z": "02166459b9eae082",
+        "g": "930d3b57ff37d8ec",
+        "name": "SPEAKER OUT",
+        "links": [
+            "3bd57099.afbdb8"
+        ],
+        "x": 1465,
+        "y": 220,
+        "wires": []
+    },
+    {
+        "id": "a1cb29b74d6c3679",
+        "type": "link in",
+        "z": "02166459b9eae082",
+        "g": "930d3b57ff37d8ec",
+        "name": "TODO IN (API)",
+        "links": [
+            "d58ed01683ff5623"
+        ],
+        "x": 155,
+        "y": 400,
+        "wires": [
+            [
+                "7461b08d49a1be13"
+            ]
+        ]
+    },
+    {
+        "id": "0441bea9a105c2ba",
+        "type": "debug",
+        "z": "02166459b9eae082",
+        "g": "930d3b57ff37d8ec",
+        "name": "stderr & ret",
+        "active": false,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "true",
+        "targetType": "full",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 425,
+        "y": 440,
+        "wires": [],
+        "l": false
+    },
+    {
+        "id": "1b7c8438a8be2967",
+        "type": "debug",
+        "z": "02166459b9eae082",
+        "g": "930d3b57ff37d8ec",
+        "name": "stderr & ret",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "true",
+        "targetType": "full",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 1415,
+        "y": 260,
+        "wires": [],
+        "l": false
+    },
+    {
+        "id": "8f6fa1986a83d2ac",
+        "type": "function",
+        "z": "02166459b9eae082",
+        "g": "930d3b57ff37d8ec",
+        "name": "Prepare",
+        "func": "msg.payload = {\"text\": \"text\", \"likelihood\": 0, \"seconds\": 0, \"siteId\": \"unkown\", \"sessionId\": \"fake\", \"wakewordId\": null, \"asrTokens\": [[]], \"lang\": null};\nmsg.payload.text = msg.tts_text;\nmsg.payload.likelihood = msg.tts_confidence;\nmsg.payload.seconds = msg.tts_time;\nmsg.payload.siteId = msg.siteId;\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 325,
+        "y": 500,
+        "wires": [
+            [
+                "3fae958982c88619"
+            ]
+        ],
+        "l": false
+    },
+    {
+        "id": "3fae958982c88619",
+        "type": "mqtt out",
+        "z": "02166459b9eae082",
+        "g": "930d3b57ff37d8ec",
+        "name": "textCaptured to Watch",
+        "topic": "hermes/asr/textCaptured",
+        "qos": "",
+        "retain": "",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "f96ab142.d8bab8",
+        "x": 385,
+        "y": 500,
+        "wires": [],
+        "l": false
+    },
+    {
+        "id": "ca5e205c88e26bdd",
+        "type": "debug",
+        "z": "02166459b9eae082",
+        "g": "930d3b57ff37d8ec",
+        "name": "stderr & ret",
+        "active": false,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "true",
+        "targetType": "full",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 995,
+        "y": 260,
+        "wires": [],
+        "l": false
+    },
+    {
+        "id": "6dafc555a9c9f6e2",
+        "type": "exec",
+        "z": "02166459b9eae082",
+        "g": "930d3b57ff37d8ec",
+        "command": "curl",
+        "addpay": "payload",
+        "append": "",
+        "useSpawn": "false",
+        "timer": "",
+        "winHide": false,
+        "oldrc": false,
+        "name": "Get token for ToDo",
+        "x": 325,
+        "y": 400,
+        "wires": [
+            [
+                "4fce3d9533a09a8c"
+            ],
+            [
+                "0441bea9a105c2ba"
+            ],
+            [
+                "0441bea9a105c2ba"
+            ]
+        ],
+        "l": false
+    },
+    {
+        "id": "4fce3d9533a09a8c",
+        "type": "json",
+        "z": "02166459b9eae082",
+        "g": "930d3b57ff37d8ec",
+        "name": "",
+        "property": "payload",
+        "action": "",
+        "pretty": false,
+        "x": 425,
+        "y": 400,
+        "wires": [
+            [
+                "c2ae3ba8e273d563"
+            ]
+        ],
+        "l": false
+    },
+    {
+        "id": "49d3a12357f19d82",
+        "type": "function",
+        "z": "02166459b9eae082",
+        "g": "930d3b57ff37d8ec",
+        "name": "Prepare Add task",
+        "func": "//get list as array from LLM\n// 1. Text sicher aus dem LLM-Objekt holen\nmsg.tts_text_clear = msg.payload.choices[0].text;\n\n// 2. Robuste Bereinigung\nlet list = msg.tts_text_clear\n    .replace(/[.!?;]/g, \"\")      // Alle Satzzeichen am Ende entfernen\n    .split(\",\")                  // Am Komma trennen, so dass daraus ein array wird\n    .map(item => item.trim())    // Leerzeichen vorn/hinten weg\n    .filter(item => item.length > 0); // Leere Einträge aus Array löschen, falls 2 Komma hintereinander waren \n\n// 3. Fallback: Falls die KI doch \"und\" statt Komma benutzt hat\nif (list.length === 1 && list[0].includes(\" und \")) {\n    list = list[0].split(\" und \").map(s => s.trim());\n}\n\nlet compoundArray;\n\n// check array for emptiness\nif (Array.isArray(list) && list.length > 0) {\n\n    //create for every element a content for api call\n    compoundArray = list.map(taskTitle => {\n    return {\n        \"api\": \"SYNO.NoteStation.Todo\",\n        \"method\": \"create\",\n        \"version\": 2,\n        \"title\": taskTitle\n        };\n    });\n\n        \n} else {\n    \n    msg.tts_text = \"Es gibt keine Elemente, um diese an \" + msg.tts_title + \" zu hängen.\";\n    node.warn(\"Empty list, no element to add at \" + msg.tts_title);\n    \n    return [null, msg];\n}\n\n// 3. Das Array für den HTTP-Request in einen JSON-String umwandeln\nlet compoundJsonString = JSON.stringify(compoundArray);\n// encoden\nlet encodedCompoundJsonString = encodeURIComponent(compoundJsonString);\n\n//prepare API call for ToDo(s)\nlet param = `-ksL -X POST \"192.168.1.141:5000/webapi/entry.cgi\" ` +\n    //`-H \"Referer: http://192.168.1.141:5000/\" ` +\n    `-H \"X-SYNO-TOKEN: ${msg.synotoken}\" ` +\n    `-d \"api=SYNO.Entry.Request\" ` +   // Der \"Verteiler\" für Compound\n    `-d \"method=request\" ` +\n    `-d \"version=1\" ` +\n    `-d 'compound=${encodedCompoundJsonString}' ` +\n    `-d \"_sid=${msg.sid}\"`;\n\nmsg.payload = param;\n\nreturn msg;\n\n/*---------- Replace \"command words\" from string----------\n//words to replace\nlet wordsToFind = [\n    // WICHTIG: Wildcards hier als Platzhalter lassen\n    \"erinnere daran\",\n    \"erinnere daran, dass\",\n    \"erinnere daran, die\",\n    \"erinnere an\",\n    \"füge meiner hinzu\",\n    \"auf die\", \"meiner\", \"hinzu\", \"aufgabenliste\", \"die\", \"der\",\n    \"setze\", \"füge\", \"packe\", \"packer\", \"liste\"\n];\n\n// Falls msg.title oder msg.nodeUser existieren, vorne anfügen\n//if (msg.title) wordsToFind.unshift(msg.title);\n\n//escaping and add word boundaries \\b\nlet escapedWords = wordsToFind\n    .filter(w => w) \n    .map(w => {\n        if (w.includes(\".*?\")) {\n            // Spezialfall Wildcard-Phrase: \n            // 1. Schütze die Wildcard vorübergehend\n            // 2. Escape andere Sonderzeichen (wie das Komma)\n            // 3. Setze die Wildcard wieder ein\n            return w\n                .replace(/[.*+?^${}()|[\\]\\\\]/g, '\\\\$&') // Alles escapen\n                .replace(/\\\\\\.\\\\\\*\\\\\\?/g, '.*?');      // Die Wildcard wieder scharf schalten\n        }\n        // Normale Wörter: Mit Wortgrenzen \\b schützen\n        return \"\\\\b\" + w.replace(/[.*+?^${}()|[\\]\\\\]/g, '\\\\$&') + \"\\\\b\";\n    });\n\n//Create a regular expression pattern (case-insensitive, global)\nlet regex = new RegExp(escapedWords.join(\"|\"), \"gi\"); // \"gi\" für global und case-insensitive\n\n// Ersetzung\nif (msg.tts_text) {\n    msg.tts_text_clear = msg.tts_text\n        .replace(regex, \" \")        // Entfernt die ganze Phrase inklusive Wildcard-Inhalt\n        .replace(/\\s+/g, ' ')       // Mehrere Leerzeichen zu einem\n        .trim();                    // Leerzeichen am Anfang/Ende weg\n}\n\n---------- End Replace \"command words\" from string----------*/\n\n",
+        "outputs": 2,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 695,
+        "y": 400,
+        "wires": [
+            [
+                "efba5c988f5faaec"
+            ],
+            [
+                "df4301a0b48002b9"
+            ]
+        ],
+        "l": false
+    },
+    {
+        "id": "990baed0857a088a",
+        "type": "exec",
+        "z": "02166459b9eae082",
+        "g": "930d3b57ff37d8ec",
+        "command": "curl",
+        "addpay": "payload",
+        "append": "",
+        "useSpawn": "false",
+        "timer": "",
+        "winHide": false,
+        "oldrc": false,
+        "name": "get Note list",
+        "x": 565,
+        "y": 220,
+        "wires": [
+            [
+                "a5ee1c559692c237"
+            ],
+            [
+                "af49eef713fcdeca"
+            ],
+            [
+                "af49eef713fcdeca"
+            ]
+        ],
+        "l": false
+    },
+    {
+        "id": "a5ee1c559692c237",
+        "type": "json",
+        "z": "02166459b9eae082",
+        "g": "930d3b57ff37d8ec",
+        "name": "",
+        "property": "payload",
+        "action": "",
+        "pretty": false,
+        "x": 625,
+        "y": 220,
+        "wires": [
+            [
+                "2febb5ebd804c104"
+            ]
+        ],
+        "l": false
+    },
+    {
+        "id": "ee7469a1b8405fd8",
+        "type": "function",
+        "z": "02166459b9eae082",
+        "g": "930d3b57ff37d8ec",
+        "name": "add new ToDo to content of note",
+        "func": "//get list as array from LLM\n// 1. Text sicher aus dem LLM-Objekt holen\nmsg.tts_text_clear = msg.payload.choices[0].text;\n\n// 2. Robuste Bereinigung\nlet list = msg.tts_text_clear\n    .replace(/[.!?;]/g, \"\")      // Alle Satzzeichen am Ende entfernen\n    .split(\",\")                  // Am Komma trennen\n    .map(item => item.trim())    // Leerzeichen vorn/hinten weg\n    .filter(item => item.length > 0); // Leere Einträge löschen\n\n// 3. Fallback: Falls die KI doch \"und\" statt Komma benutzt hat\nif (list.length === 1 && list[0].includes(\" und \")) {\n    list = list[0].split(\" und \").map(s => s.trim());\n}\n\n// add each element separately to the content\nif (Array.isArray(list) && list.length > 0) {\n\n    // check every element\n    for (const item of list) {\n        // add elemet to content\n        msg.content += `<div><div><input type=\"image\" class=\"syno-notestation-editor-checkbox\" src=\"3rdparty/NoteStation/images/editor_checkbox_01.png\"> ${item}</div></div>`;\n    }\n} else {\n    \n    msg.tts_text = \"Es gibt keine Elemente, um diese an \" + msg.title + \" zu hängen.\";\n    node.warn(\"Empty list, no element to add at \" + msg.tts_title);\n    \n    return [null, msg];\n}\n\n//encode content\nmsg.content = encodeURIComponent(msg.content);\n    \n//add created content\nlet param = ` -ksL -X POST 'http://192.168.1.141:5000/webapi/entry.cgi' \\\\\n        -H 'X-SYNO-TOKEN: ${msg.synotoken}' \\\\\n        -H 'Content-Type: application/x-www-form-urlencoded' \\\\\n        -d 'api=SYNO.NoteStation.Note' \\\\\n        -d 'version=1' \\\\\n        -d 'method=set' \\\\\n        -d 'object_id=${msg.object_id}' \\\\\n        -d 'content=${msg.content}' \\\\\n        -d '_sid=${msg.sid}' `;\n\nmsg.payload = param;\n\nreturn [msg,null];",
+        "outputs": 2,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1275,
+        "y": 220,
+        "wires": [
+            [
+                "f967c8466cdc5da7"
+            ],
+            [
+                "09552ea0edc75e14"
+            ]
+        ],
+        "l": false
+    },
+    {
+        "id": "af49eef713fcdeca",
+        "type": "debug",
+        "z": "02166459b9eae082",
+        "g": "930d3b57ff37d8ec",
+        "name": "stderr & ret",
+        "active": false,
+        "tosidebar": true,
+        "console": true,
+        "tostatus": false,
+        "complete": "true",
+        "targetType": "full",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 625,
+        "y": 260,
+        "wires": [],
+        "l": false
+    },
+    {
+        "id": "2febb5ebd804c104",
+        "type": "change",
+        "z": "02166459b9eae082",
+        "g": "930d3b57ff37d8ec",
+        "name": "search existing notes in tts_text",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "(\t     /* 1. Hilfsfunktion sicher definieren, Entfernt Leerzeichen, Bindestriche und macht alles klein */\t     $normalize := function($str) {\t       $str ? $lowercase($replace($str, /[ -]/, \"\")) : \"\"\t\t     };\t   \t     /* 2. Vorbereitung der Daten */\t     $text := $$.tts_text ? $$.tts_text : \"\";\t     $notes := payload.data.notes ? payload.data.notes : [];\t     \t     $targetText := $normalize($text);\t   \t     /* 3. Filtern mit Sicherheitsprüfung */\t     $ergebnis := $notes[\t       $normalize(title) != \"\" and $contains($targetText, $normalize(title))\t     ].{\t          \"object_id\": object_id,\t          \"title\": title\t     };\t   \t   \t   /* Rückgabe */\t  $ergebnis ? $ergebnis : []  \t  \t\t)",
+                "tot": "jsonata"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 695,
+        "y": 220,
+        "wires": [
+            [
+                "7f0b319ad0dfc6ea"
+            ]
+        ],
+        "l": false
+    },
+    {
+        "id": "f967c8466cdc5da7",
+        "type": "exec",
+        "z": "02166459b9eae082",
+        "g": "930d3b57ff37d8ec",
+        "command": "curl",
+        "addpay": "payload",
+        "append": "",
+        "useSpawn": "false",
+        "timer": "",
+        "winHide": false,
+        "oldrc": false,
+        "name": "Add new ToDo to existing content",
+        "x": 1325,
+        "y": 220,
+        "wires": [
+            [
+                "672eb94621e20634",
+                "1b7c8438a8be2967"
+            ],
+            [
+                "1b2be314576577c6"
+            ],
+            [
+                "1b2be314576577c6"
+            ]
+        ],
+        "l": false
+    },
+    {
+        "id": "6f8ffa4e40491765",
+        "type": "debug",
+        "z": "02166459b9eae082",
+        "g": "930d3b57ff37d8ec",
+        "name": "stderr & ret",
+        "active": true,
+        "tosidebar": true,
+        "console": true,
+        "tostatus": false,
+        "complete": "true",
+        "targetType": "full",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 835,
+        "y": 460,
+        "wires": [],
+        "l": false
+    },
+    {
+        "id": "7f0b319ad0dfc6ea",
+        "type": "switch",
+        "z": "02166459b9eae082",
+        "g": "930d3b57ff37d8ec",
+        "name": "Check for empty array",
+        "property": "payload",
+        "propertyType": "msg",
+        "rules": [
+            {
+                "t": "nempty"
+            },
+            {
+                "t": "empty"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 2,
+        "x": 755,
+        "y": 220,
+        "wires": [
+            [
+                "e8347951c353adbd"
+            ],
+            [
+                "761b5b3590f581f6"
+            ]
+        ],
+        "l": false
+    },
+    {
+        "id": "6ace160ba7fe549f",
+        "type": "mqtt out",
+        "z": "02166459b9eae082",
+        "g": "930d3b57ff37d8ec",
+        "name": "textCaptured to Watch",
+        "topic": "hermes/asr/textCaptured",
+        "qos": "",
+        "retain": "",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "f96ab142.d8bab8",
+        "x": 885,
+        "y": 280,
+        "wires": [],
+        "l": false
+    },
+    {
+        "id": "336be093146a4aa5",
+        "type": "function",
+        "z": "02166459b9eae082",
+        "g": "930d3b57ff37d8ec",
+        "name": "Prepare",
+        "func": "msg.payload = {\"text\": \"text\", \"likelihood\": 0, \"seconds\": 0, \"siteId\": \"unkown\", \"sessionId\": \"fake\", \"wakewordId\": null, \"asrTokens\": [[]], \"lang\": null};\nmsg.payload.text = msg.tts_text;\nmsg.payload.likelihood = msg.tts_confidence;\nmsg.payload.seconds = msg.tts_time;\nmsg.payload.siteId = msg.siteId;\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 835,
+        "y": 280,
+        "wires": [
+            [
+                "6ace160ba7fe549f"
+            ]
+        ],
+        "l": false
+    },
+    {
+        "id": "2df62f7d54893545",
+        "type": "function",
+        "z": "02166459b9eae082",
+        "g": "930d3b57ff37d8ec",
+        "name": "Say 'adding to-do'",
+        "func": "var module = global.get(\"module\");\nlet language = module.settingsGetValue(\"msgLang\");\nlet siteId = msg.siteId;\n\n\nmsg.payload = {\n    text:  \"Entschuldigung, aber die von Ihnen erwähnte Liste scheint noch nicht zu existieren!\" , //askingMsg,\n    siteId: siteId,\n    lang: language\n};\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 835,
+        "y": 320,
+        "wires": [
+            [
+                "4a8b1840178d289c"
+            ]
+        ],
+        "l": false
+    },
+    {
+        "id": "4a8b1840178d289c",
+        "type": "link out",
+        "z": "02166459b9eae082",
+        "g": "930d3b57ff37d8ec",
+        "name": "SPEAKER OUT",
+        "links": [
+            "3bd57099.afbdb8"
+        ],
+        "x": 885,
+        "y": 320,
+        "wires": []
+    },
+    {
+        "id": "e8347951c353adbd",
+        "type": "function",
+        "z": "02166459b9eae082",
+        "g": "930d3b57ff37d8ec",
+        "name": "get full content of note",
+        "func": "msg.object_id = msg.payload.object_id;\n\n// Vollständigen Inhalt einer spezifischen Notiz abrufen\nlet param = `-ksL -X POST \"http://192.168.1.141:5000/webapi/entry.cgi\" ` +\n            `-H \"X-SYNO-TOKEN: ${msg.synotoken}\" ` +\n            `-H \"Content-Type: application/x-www-form-urlencoded\" ` +\n            `-d \"api=SYNO.NoteStation.Note\" ` +\n            `-d \"version=2\" ` +\n            `-d \"method=get\" ` +\n            `-d \"object_id=${msg.object_id}\" ` +\n            `-d \"_sid=${msg.sid}\"`;\n\n\n\nmsg.payload = param;\n\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 835,
+        "y": 220,
+        "wires": [
+            [
+                "38dd69622f8281fc"
+            ]
+        ],
+        "l": false
+    },
+    {
+        "id": "38dd69622f8281fc",
+        "type": "exec",
+        "z": "02166459b9eae082",
+        "g": "930d3b57ff37d8ec",
+        "command": "curl",
+        "addpay": "payload",
+        "append": "",
+        "useSpawn": "false",
+        "timer": "",
+        "winHide": false,
+        "oldrc": false,
+        "name": "get content of Note",
+        "x": 935,
+        "y": 220,
+        "wires": [
+            [
+                "d36446fc06e786e9"
+            ],
+            [
+                "ca5e205c88e26bdd"
+            ],
+            [
+                "ca5e205c88e26bdd"
+            ]
+        ],
+        "l": false
+    },
+    {
+        "id": "d36446fc06e786e9",
+        "type": "json",
+        "z": "02166459b9eae082",
+        "g": "930d3b57ff37d8ec",
+        "name": "",
+        "property": "payload",
+        "action": "",
+        "pretty": false,
+        "x": 995,
+        "y": 220,
+        "wires": [
+            [
+                "c47a2472b9fe9e8e"
+            ]
+        ],
+        "l": false
+    },
+    {
+        "id": "b8d0d3734a4d4b03",
+        "type": "debug",
+        "z": "02166459b9eae082",
+        "g": "930d3b57ff37d8ec",
+        "name": "stderr & ret",
+        "active": false,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "true",
+        "targetType": "full",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 425,
+        "y": 260,
+        "wires": [],
+        "l": false
+    },
+    {
+        "id": "a5c59c06d2cf2a41",
+        "type": "function",
+        "z": "02166459b9eae082",
+        "g": "930d3b57ff37d8ec",
+        "name": "Say 'adding to-do'",
+        "func": "var module = global.get(\"module\");\nlet language = module.settingsGetValue(\"msgLang\");\nlet siteId = msg.siteId;\n\n\nmsg.payload = {\n    text:  \"Entschuldigung, aber es scheint, dass entweder der Benutzername oder das Passwort nicht gesetzt sind.\" , //askingMsg,\n    siteId: siteId,\n    lang: language\n};\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 325,
+        "y": 540,
+        "wires": [
+            [
+                "2ba23ce46d0bf685"
+            ]
+        ],
+        "l": false
+    },
+    {
+        "id": "2ba23ce46d0bf685",
+        "type": "link out",
+        "z": "02166459b9eae082",
+        "g": "930d3b57ff37d8ec",
+        "name": "SPEAKER OUT",
+        "links": [
+            "3bd57099.afbdb8"
+        ],
+        "x": 385,
+        "y": 540,
+        "wires": []
+    },
+    {
+        "id": "5d9ce85fa88366fa",
+        "type": "mqtt out",
+        "z": "02166459b9eae082",
+        "g": "930d3b57ff37d8ec",
+        "name": "textCaptured to Watch",
+        "topic": "hermes/asr/textCaptured",
+        "qos": "",
+        "retain": "",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "f96ab142.d8bab8",
+        "x": 885,
+        "y": 380,
+        "wires": [],
+        "l": false
+    },
+    {
+        "id": "d9afb2c5c931dc9d",
+        "type": "function",
+        "z": "02166459b9eae082",
+        "g": "930d3b57ff37d8ec",
+        "name": "Prepare",
+        "func": "msg.payload = {\"text\": \"text\", \"likelihood\": 0, \"seconds\": 0, \"siteId\": \"unkown\", \"sessionId\": \"fake\", \"wakewordId\": null, \"asrTokens\": [[]], \"lang\": null};\nmsg.payload.text = msg.tts_text;\nmsg.payload.likelihood = msg.tts_confidence;\nmsg.payload.seconds = msg.tts_time;\nmsg.payload.siteId = msg.siteId;\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 835,
+        "y": 380,
+        "wires": [
+            [
+                "5d9ce85fa88366fa"
+            ]
+        ],
+        "l": false
+    },
+    {
+        "id": "66b5a42214e32ca6",
+        "type": "function",
+        "z": "02166459b9eae082",
+        "g": "930d3b57ff37d8ec",
+        "name": "Say 'adding to-do'",
+        "func": "var module = global.get(\"module\");\nlet language = module.settingsGetValue(\"msgLang\");\nlet siteId = msg.siteId;\n\n\nmsg.payload = {\n    text: \"Folgendes wurde der Aufgabenliste von \" + msg.nodeUser + \" hinzugefügt: \" + msg.tts_text_clear, //askingMsg,\n    siteId: siteId,\n    lang: language\n};\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 835,
+        "y": 420,
+        "wires": [
+            [
+                "969a450d71cb1feb"
+            ]
+        ],
+        "l": false
+    },
+    {
+        "id": "969a450d71cb1feb",
+        "type": "link out",
+        "z": "02166459b9eae082",
+        "g": "930d3b57ff37d8ec",
+        "name": "SPEAKER OUT",
+        "links": [
+            "3bd57099.afbdb8"
+        ],
+        "x": 885,
+        "y": 420,
+        "wires": []
+    },
+    {
+        "id": "c47a2472b9fe9e8e",
+        "type": "function",
+        "z": "02166459b9eae082",
+        "g": "930d3b57ff37d8ec",
+        "name": "Prepare LLM request",
+        "func": "msg.object_id = msg.payload.data.object_id;\nmsg.title = msg.payload.data.title;\nmsg.content = msg.payload.data.content;\n\n// 1. Ziel-Konfiguration\nmsg.url = \"http://localhost:4001/v1/completions\";\nmsg.method = \"POST\";\nmsg.headers = {\n    \"Content-Type\": \"application/json\"\n    };\n\nlet promptDefaultText = \"### SYSTEM:\\n\" +\n                        \"Du bist ein Parser für Aufgabenlisten.Dein Ziel ist es, den 'Daten-Müll' vom 'Kern-Inhalt' zu trennen.\\n\" +\n\n                        \"### LOGISCHE STRUKTUR:\\n\" +\n                        \"Ein Satz besteht aus: [CONTAINER] + [INHALT] + [FLOSKEL].\\n\" +\n                        \"- CONTAINER: Wörter wie 'Liste', 'Zettel', 'auf die...', 'notiere'. (Wird gelöscht)\\n\" +\n                        \"- FLOSKEL: 'bitte', 'nicht vergessen', 'denk dran'. (Wird gelöscht)\\n\" +\n                        \"- INHALT: Die eigentliche Aufgabe. (Wird ausgegeben)\\n\" +\n\n                        \"### ABSTRAKTE DEMONSTRATION:\\n\" +\n                        \"Eingabe: 'Schreib auf die Gartenliste Rasen mähen Blumen gießen bitte'\\n\" +\n                        \"Extraktion: Rasen mähen, Blumen gießen\\n\" +\n\n                        \"Eingabe: 'Packe Brot und Brötchen auch noch auf die Einkaufsliste'\\n\" +\n                        \"Extraktion: Brot, Brötchen\\n\" +\n\n                        \"Eingabe: 'Für die Sport Liste heute laufen gehen nicht vergessen'\\n\" +\n                        \"Extraktion: heute laufen gehen\\n\" +\n\n                        \"### AKTUELLE VERARBEITUNG:\\n\";\n\nvar module = global.get(\"module\");\nvar language = module.settingsGetValue(\"msgLang\");\nlet model = module.settingsGetValue(\"llm-model\");\nlet temperature = msg.payload.temperature || 0;\nlet max_tokens = msg.payload.llm_max_tokens || 150;\nlet xparameter = \" --single-turn\";;\nlet prompt = promptDefaultText;\n//cleaning string?\nlet query = msg.tts_text.replaceAll(\"'\", \"\");\n\nprompt += \"Eingabe: '\" + query + \"'\\n Ergebnis: \";\nprompt = prompt.replace(/'/g, \"'\\\\''\");\n\n// 2. Daten für das LLM (Phi)\n// Wichtig: Die HTTP Node sendet msg.payload automatisch als Body\nmsg.payload = {\n    \"prompt\": prompt,\n    \"model\": model,\n    \"temperature\": temperature,\n    \"max_tokens\": max_tokens,\n    \"xparameter\": xparameter,\n    \"stop\": [\"\\n\", \"Eingabe:\"]\n};\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1055,
+        "y": 220,
+        "wires": [
+            [
+                "a3f40877072bcc21"
+            ]
+        ],
+        "l": false
+    },
+    {
+        "id": "a3f40877072bcc21",
+        "type": "http request",
+        "z": "02166459b9eae082",
+        "g": "930d3b57ff37d8ec",
+        "name": "LLM Request",
+        "method": "use",
+        "ret": "obj",
+        "paytoqs": "ignore",
+        "url": "",
+        "tls": "",
+        "persist": false,
+        "proxy": "",
+        "insecureHTTPParser": false,
+        "authType": "",
+        "senderr": false,
+        "headers": [],
+        "x": 1170,
+        "y": 220,
+        "wires": [
+            [
+                "ee7469a1b8405fd8"
+            ]
+        ]
+    },
+    {
+        "id": "b14de789b35d7e8e",
+        "type": "mqtt out",
+        "z": "02166459b9eae082",
+        "g": "930d3b57ff37d8ec",
+        "name": "textCaptured to Watch",
+        "topic": "hermes/asr/textCaptured",
+        "qos": "",
+        "retain": "",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "f96ab142.d8bab8",
+        "x": 1375,
+        "y": 300,
+        "wires": [],
+        "l": false
+    },
+    {
+        "id": "584902aabdb06add",
+        "type": "function",
+        "z": "02166459b9eae082",
+        "g": "930d3b57ff37d8ec",
+        "name": "Prepare",
+        "func": "msg.payload = {\"text\": \"text\", \"likelihood\": 0, \"seconds\": 0, \"siteId\": \"unkown\", \"sessionId\": \"fake\", \"wakewordId\": null, \"asrTokens\": [[]], \"lang\": null};\nmsg.payload.text = msg.tts_text;\nmsg.payload.likelihood = msg.tts_confidence;\nmsg.payload.seconds = msg.tts_time;\nmsg.payload.siteId = msg.siteId;\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1325,
+        "y": 300,
+        "wires": [
+            [
+                "b14de789b35d7e8e"
+            ]
+        ],
+        "l": false
+    },
+    {
+        "id": "c7f6aa3c8140883e",
+        "type": "function",
+        "z": "02166459b9eae082",
+        "g": "930d3b57ff37d8ec",
+        "name": "Say 'adding to-do'",
+        "func": "var module = global.get(\"module\");\nlet language = module.settingsGetValue(\"msgLang\");\nlet siteId = msg.siteId;\n\n\nmsg.payload = {\n    text: \"Es gibt keine Elemente, um diese an \" + msg.title + \" zu hängen!\" , //askingMsg,\n    siteId: siteId,\n    lang: language\n};\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1325,
+        "y": 340,
+        "wires": [
+            [
+                "3f087c68362ae787"
+            ]
+        ],
+        "l": false
+    },
+    {
+        "id": "3f087c68362ae787",
+        "type": "link out",
+        "z": "02166459b9eae082",
+        "g": "930d3b57ff37d8ec",
+        "name": "SPEAKER OUT",
+        "links": [
+            "3bd57099.afbdb8"
+        ],
+        "x": 1375,
+        "y": 340,
+        "wires": []
+    },
+    {
+        "id": "c2ae3ba8e273d563",
+        "type": "function",
+        "z": "02166459b9eae082",
+        "g": "930d3b57ff37d8ec",
+        "name": "Prepare Add task",
+        "func": "msg.content     = msg.payload.data.content;\nmsg.sid         = msg.payload.data.sid;\nmsg.synotoken   = msg.payload.data.synotoken;\n\n// 1. Ziel-Konfiguration\nmsg.url = \"http://localhost:4001/v1/completions\";\nmsg.method = \"POST\";\nmsg.headers = {\n    \"Content-Type\": \"application/json\"\n    };\n\nlet promptDefaultText = \"### SYSTEM:\\n\" +\n                        \"Du bist ein Parser für Aufgabenlisten.Dein Ziel ist es, den 'Daten-Müll' vom 'Kern-Inhalt' zu trennen.\\n\" +\n\n                        \"### LOGISCHE STRUKTUR:\\n\" +\n                        \"Ein Satz besteht aus: [CONTAINER] + [INHALT] + [FLOSKEL].\\n\" +\n                        \"- CONTAINER: Wörter wie 'Liste', 'Zettel', 'auf die...', 'notiere'. (Wird gelöscht)\\n\" +\n                        \"- FLOSKEL: 'bitte', 'nicht vergessen', 'denk dran'. (Wird gelöscht)\\n\" +\n                        \"- INHALT: Die eigentliche Aufgabe. (Wird ausgegeben)\\n\" +\n                         \"Alles, was den Ort der Notiz beschreibt (z.B. 'Toms Liste', 'meinen Zettel'), ist Teil des CONTAINERS und darf niemals im Ergebnis erscheinen.\\n\" +\n\n                        \"### ABSTRAKTE DEMONSTRATION:\\n\" +\n                        \"Eingabe: 'Schreib auf die Gartenliste Rasen mähen Blumen gießen bitte'\\n\" +\n                        \"Extraktion: Rasen mähen, Blumen gießen\\n\" +\n\n                        \"Eingabe: 'Packe Brot und Brötchen auch noch auf die Einkaufsliste'\\n\" +\n                        \"Extraktion: Brot, Brötchen\\n\" +\n\n                        \"Eingabe: 'Für die Sport Liste heute laufen gehen nicht vergessen'\\n\" +\n                        \"Extraktion: heute laufen gehen\\n\" +\n\n                        \"### AKTUELLE VERARBEITUNG:\\n\";\n/*\n\n\"### SYSTEM:\\n\" + \n                        \"Du bist ein Sprach-Analyst. Deine Aufgabe ist es, Sätze in 'Zielort' und 'Aufgabe' zu zerlegen.\\n\" + \n                        \"Gib NUR die Aufgabe aus.\\n\" + \n\n                        \"### STRUKTUR-ANALYSE:\\n\" + \n                        \"Satzbau: [Aktion/Befehl] + [Ziel-Liste] + [Eigentliche Aufgabe]\\n\" + \n                        \"Regel: Alles, was die Liste oder den Befehl beschreibt, wird ignoriert. Nur die Aufgabe zählt.\\n\" + \n\n                        \"### ANALYSE-MUSTER:\\n\" + \n                        \"Eingabe: 'Pack auf die Einkaufsliste noch Bananen drauf'\\n\" + \n                        \"Ziel-Liste: Einkaufsliste\\n\" + \n                        \"Aufgabe: Bananen\\n\" + \n  \n                        \"Eingabe: 'Setze auf Toms liste zähne putzen nicht vergessen'\\n\" + \n                        \"Ziel-Liste: Toms liste\\n\" + \n                        \"Aufgabe: zähne putzen\\n\" + \n  \n                        \"Eingabe: 'Notiere auf der Urlaubsliste Koffer packen'\\n\" + \n                        \"Ziel-Liste: Urlaubsliste\\n\" + \n                        \"Aufgabe: Koffer packen\\n\" + \n                        \n                        \"Eingabe: 'Schreib Weihnachtsliste erstellen auf die Aufgaben-Liste'\\n \" +\n                        \"Ziel-Liste: Aufgabenliste\\n\" + \n                        \"Ergebnis: Weihnachtsliste erstellen\\n \" +\n\n                        \"Eingabe: 'Pack mal Milch auf die Einkaufsliste und bring bitte den Müll raus' \\n \" +\n                        \"Ziel-Liste: Einkaufsliste\\n\" + \n                        \"Ergebnis: Milch, Müll raus bringen\\n \" +\n                        \n                        \"Eingabe: 'Einkauf abschließen auf die Hausbauliste setzen' \\n \" +\n                        \"Ziel_Liste: Hausbauliste\\n\" + \n                        \"Ergebnis: Einkauf abschließen\\n \" +\n                        \n                        \"Eingabe: 'Für die Hausbau Liste Frau Mayer anrufen nicht vergessen'\\n \" +\n                        \"Ziel-Liste: Hausbauliste\"\n                        \"Ergebnis: Frau Mayer anrufen\\n \" +\n                        \n                        \"### AKTUELLE AUFGABE:\\n \";\n*/\n\n\nvar module = global.get(\"module\");\nvar language = module.settingsGetValue(\"msgLang\");\nlet model = module.settingsGetValue(\"llm-model\");\nlet temperature = 0;\nlet max_tokens = msg.payload.llm_max_tokens || 150;\nlet xparameter = \" --single-turn\";;\nlet prompt = promptDefaultText;\n//cleaning string?\nlet query = msg.tts_text.replaceAll(\"'\", \"\");\n\nprompt += \"Eingabe: '\" + query + \"'\\n Ergebnis: \";\nprompt = prompt.replace(/'/g, \"'\\\\''\");\n\n// 2. Daten für das LLM (Phi)\n// Wichtig: Die HTTP Node sendet msg.payload automatisch als Body\nmsg.payload = {\n    \"prompt\": prompt,\n    \"model\": model,\n    \"temperature\": temperature,\n    \"max_tokens\": max_tokens,\n    \"xparameter\": xparameter,\n    \"stop\": [\"\\n\", \"Eingabe:\"]\n};\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 485,
+        "y": 400,
+        "wires": [
+            [
+                "7f2298c53856311a"
+            ]
+        ],
+        "l": false
+    },
+    {
+        "id": "7f2298c53856311a",
+        "type": "http request",
+        "z": "02166459b9eae082",
+        "g": "930d3b57ff37d8ec",
+        "name": "LLM Request",
+        "method": "use",
+        "ret": "obj",
+        "paytoqs": "ignore",
+        "url": "",
+        "tls": "",
+        "persist": false,
+        "proxy": "",
+        "insecureHTTPParser": false,
+        "authType": "",
+        "senderr": false,
+        "headers": [],
+        "x": 590,
+        "y": 400,
+        "wires": [
+            [
+                "49d3a12357f19d82"
+            ]
+        ]
+    },
+    {
+        "id": "94bbb51a3d938c79",
+        "type": "mqtt out",
+        "z": "02166459b9eae082",
+        "g": "930d3b57ff37d8ec",
+        "name": "textCaptured to Watch",
+        "topic": "hermes/asr/textCaptured",
+        "qos": "",
+        "retain": "",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "f96ab142.d8bab8",
+        "x": 795,
+        "y": 500,
+        "wires": [],
+        "l": false
+    },
+    {
+        "id": "5d1b592f3b6d8030",
+        "type": "function",
+        "z": "02166459b9eae082",
+        "g": "930d3b57ff37d8ec",
+        "name": "Prepare",
+        "func": "msg.payload = {\"text\": \"text\", \"likelihood\": 0, \"seconds\": 0, \"siteId\": \"unkown\", \"sessionId\": \"fake\", \"wakewordId\": null, \"asrTokens\": [[]], \"lang\": null};\nmsg.payload.text = msg.tts_text;\nmsg.payload.likelihood = msg.tts_confidence;\nmsg.payload.seconds = msg.tts_time;\nmsg.payload.siteId = msg.siteId;\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 745,
+        "y": 500,
+        "wires": [
+            [
+                "94bbb51a3d938c79"
+            ]
+        ],
+        "l": false
+    },
+    {
+        "id": "1da32b96673b3a02",
+        "type": "function",
+        "z": "02166459b9eae082",
+        "g": "930d3b57ff37d8ec",
+        "name": "Say 'adding to-do'",
+        "func": "var module = global.get(\"module\");\nlet language = module.settingsGetValue(\"msgLang\");\nlet siteId = msg.siteId;\n\n\nmsg.payload = {\n    text: \"Es gibt keine Elemente, um diese an \" + msg.title + \" zu hängen!\" , //askingMsg,\n    siteId: siteId,\n    lang: language\n};\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 745,
+        "y": 540,
+        "wires": [
+            [
+                "d1bc4faa632bcae7"
+            ]
+        ],
+        "l": false
+    },
+    {
+        "id": "d1bc4faa632bcae7",
+        "type": "link out",
+        "z": "02166459b9eae082",
+        "g": "930d3b57ff37d8ec",
+        "name": "SPEAKER OUT",
+        "links": [
+            "3bd57099.afbdb8"
+        ],
+        "x": 795,
+        "y": 540,
+        "wires": []
+    },
+    {
+        "id": "f96ab142.d8bab8",
+        "type": "mqtt-broker",
+        "z": "83ac401be6e21b23",
+        "name": "-",
+        "broker": "localhost",
+        "port": "1883",
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": "3",
+        "keepalive": "60",
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": "",
+        "info": "-"
+    }
+]
