@@ -1,0 +1,1178 @@
+[
+    {
+        "id": "5e130b8de5a4c750",
+        "type": "group",
+        "z": "eb3e4041.662fc8",
+        "name": "THEBEN LX: DATA COLLECTION AND PRESENTATION WITH NETDATA",
+        "style": {
+            "label": true,
+            "fill": "#bfdbef"
+        },
+        "nodes": [
+            "32eded22759e6045",
+            "bd7a32d0c22b15ed",
+            "27c4b89c75274b19",
+            "552d21bb8044e9f6",
+            "3b2985eed8c65143",
+            "669527cd3fd9e269",
+            "10dab0edc0339fd1",
+            "f8bbcf5aa16d4ba6",
+            "f5bd8f0055beaea2",
+            "7817409bf96899bd",
+            "5d291acd980ca8eb",
+            "42282aa15eed343e",
+            "75d031f40e33c444",
+            "ca4d493f8f78761c",
+            "e6f2af019ca72f95",
+            "6321924af531019e",
+            "142d22c1a0da1480",
+            "21611884ea1517a0",
+            "4eb71666df5dc5a8",
+            "2a520d808bea8174",
+            "7bed0d53379e65b8",
+            "2c54138f50ccf5ea",
+            "b2fe19147486bbb0",
+            "0ff1f52620012bda",
+            "593b8c48069e5a84",
+            "73a35dad5eceb1d0",
+            "fe5232969603d65a",
+            "b687d216389703d8",
+            "9f31b8863fa40f8c",
+            "44838e11d050af69",
+            "e60ee237eda0374a",
+            "0c94daecc2925d40",
+            "538f9818a7862cd0",
+            "a81e96e40216fff5",
+            "a87a7f4075b4cba3",
+            "df30f14250065a7e",
+            "2cec8c1b68660390",
+            "123ccc64758010bf",
+            "167b8eb7b3b54475",
+            "e83ee51dc7c6116d",
+            "3ba5813cc440ec86",
+            "746918ffc11ddc23",
+            "cf3d9059c2b2b844",
+            "d1ed5d076a45f70a",
+            "aa725c4db9545fbb",
+            "79225ea17303730d",
+            "503aa8888bdef116",
+            "454cf0c0c5fad1fd",
+            "67d7c0821a8e516b",
+            "0f30ec52ec57859e",
+            "d43b7528a19d9980",
+            "dff5aad16a3f77f7",
+            "2e6051a42192f894",
+            "5aabb2ee177d34a3"
+        ],
+        "x": 2654,
+        "y": 339,
+        "w": 892,
+        "h": 782
+    },
+    {
+        "id": "32eded22759e6045",
+        "type": "catch",
+        "z": "eb3e4041.662fc8",
+        "g": "5e130b8de5a4c750",
+        "name": "",
+        "scope": [
+            "552d21bb8044e9f6",
+            "3b2985eed8c65143",
+            "dfd8622e50348512",
+            "10dab0edc0339fd1",
+            "7817409bf96899bd",
+            "5d291acd980ca8eb",
+            "75d031f40e33c444",
+            "10cc5458aab5c3ab",
+            "ca4d493f8f78761c",
+            "e6f2af019ca72f95",
+            "142d22c1a0da1480",
+            "6eb4bafeebd5cb6d",
+            "93a66946f14d731b",
+            "2a520d808bea8174",
+            "44838e11d050af69",
+            "2cec8c1b68660390",
+            "e83ee51dc7c6116d",
+            "3e7f1977e9ed8e6a",
+            "67d7c0821a8e516b",
+            "d43b7528a19d9980",
+            "0f30ec52ec57859e"
+        ],
+        "uncaught": false,
+        "x": 3220,
+        "y": 820,
+        "wires": [
+            [
+                "bd7a32d0c22b15ed"
+            ]
+        ]
+    },
+    {
+        "id": "bd7a32d0c22b15ed",
+        "type": "debug",
+        "z": "eb3e4041.662fc8",
+        "g": "5e130b8de5a4c750",
+        "name": "Exception while creating Netdata files",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 3335,
+        "y": 820,
+        "wires": [],
+        "l": false
+    },
+    {
+        "id": "27c4b89c75274b19",
+        "type": "http in",
+        "z": "eb3e4041.662fc8",
+        "g": "5e130b8de5a4c750",
+        "name": "",
+        "url": "/netdata/theben/dp/:datapoint",
+        "method": "get",
+        "upload": false,
+        "swaggerDoc": "",
+        "x": 2820,
+        "y": 1040,
+        "wires": [
+            [
+                "552d21bb8044e9f6",
+                "b2fe19147486bbb0"
+            ]
+        ]
+    },
+    {
+        "id": "552d21bb8044e9f6",
+        "type": "function",
+        "z": "eb3e4041.662fc8",
+        "g": "5e130b8de5a4c750",
+        "name": "return data",
+        "func": "if (global.get(\"module\").settingsGetValue(\"enableDataCollectionTheben\") !== true){\n    //node.warn(\"Data collection is not enabled\");\n    msg.statusCode = 500;\n    return msg;\n}\n\nlet m = msg.req.params;\nlet data = flow.get(\"data\");\n\nfor (let i = 0; i < data.length; ++i )\n{\n    if (Number(data[i].datapoint) === Number(m.datapoint)) {\n        if (data[i].value == null){\n            msg.payload = {};\n            return msg;\n        } else {\n            msg.payload = data[i];\n            return msg;\n        }\n    }\n}\nnode.warn(\"Couldn't find \" + m.datapoint);\nmsg.payload = \"?\";\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 3070,
+        "y": 1040,
+        "wires": [
+            [
+                "4eb71666df5dc5a8",
+                "0ff1f52620012bda"
+            ]
+        ]
+    },
+    {
+        "id": "3b2985eed8c65143",
+        "type": "template",
+        "z": "eb3e4041.662fc8",
+        "g": "5e130b8de5a4c750",
+        "name": "sensors.chart.py",
+        "field": "payload",
+        "fieldType": "msg",
+        "format": "python",
+        "syntax": "mustache",
+        "template": "# -*- coding: utf-8 -*-\n# Description: sensors netdata python.d plugin\n# Author: ahdabelle\n# SPDX-License-Identifier: GPL-3.0-or-later\n\nfrom bases.FrameworkServices.SimpleService import SimpleService\nimport requests\n\nORDER = []\n\nCHARTS = {}\n\nclass Service(SimpleService):\n    def __init__(self, configuration=None, name=None):\n        SimpleService.__init__(self, configuration=configuration, name=name)\n        self.definitions = CHARTS\n\n    @staticmethod\n    def check():\n        return True\n        \n    def verify_charts(self, name, dim, title, units, family, context, chart_type='line', algorithm='absolute', multiplier=1, divisor=1000):\n        \"\"\"Check if chart is defined, add it if not, then add each dimension as needed.\"\"\"\n        config = {'options': [name, title, units, family, context, chart_type]}\n        if name not in self.charts:\n            params = [name] + config['options']\n            self.charts.add_chart(params=params)\n\n        if dim not in self.charts[name]:\n            self.charts[name].add_dimension([dim, dim, algorithm, multiplier, divisor])\n\n    def get_data(self):\n        data = dict()\n        try:\n            # Fetch the sensor data\n            dataArray = requests.get(\"http://localhost:1880/netdata/theben/sensors\").json()\n            for item in dataArray:\n                name_zone = item.get('zone', '').lower().replace(\" \", \"_\").replace(\"/\", \"_\")\n                name_object = item.get('object', '').lower().replace(\" \", \"_\").replace(\"/\", \"_\")\n                name_unit = item.get('unit', '')\n                name_datapoint = str(item.get('datapoint', ''))\n\n                dimension_id = f\"{name_zone}_{name_object}\"\n\n                # Verify and add charts if necessary\n                self.verify_charts(\n                    name=name_object,\n                    dim=dimension_id,\n                    title=name_object,\n                    units=name_unit,\n                    family=name_object,\n                    context=f'sensors.{name_object}',\n                    divisor=1000\n                )\n\n                # Fetch the value for each datapoint\n                response = requests.get(f\"http://localhost:1880/netdata/theben/dp/{name_datapoint}\")\n                value = response.json().get('value')\n\n                # Handle different types of values (int, float, str, bool)\n                if isinstance(value, bool):\n                    # Convert boolean to 1 (True) or 0 (False)\n                    data[dimension_id] = int(value) * 1000\n                elif isinstance(value, (int, float)):\n                    # Convert numeric values directly\n                    data[dimension_id] = int(value * 1000)\n                elif isinstance(value, str) and value.isdigit():\n                    # Convert string digits to integer\n                    data[dimension_id] = int(value) * 1000\n                else:\n                    # Log invalid or missing values and set default to 0\n                    self.error(f\"Invalid or missing value received for {dimension_id}: '{value}'\")\n                    data[dimension_id] = 0\n\n        except requests.exceptions.RequestException as e:\n            self.error(f\"Request failed: {e}\")\n\n        return data",
+        "output": "str",
+        "x": 3080,
+        "y": 500,
+        "wires": [
+            [
+                "7817409bf96899bd"
+            ]
+        ]
+    },
+    {
+        "id": "669527cd3fd9e269",
+        "type": "debug",
+        "z": "eb3e4041.662fc8",
+        "g": "5e130b8de5a4c750",
+        "name": "restart netdata",
+        "active": false,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 3165,
+        "y": 620,
+        "wires": [],
+        "l": false
+    },
+    {
+        "id": "10dab0edc0339fd1",
+        "type": "function",
+        "z": "eb3e4041.662fc8",
+        "g": "5e130b8de5a4c750",
+        "name": "sensors",
+        "func": "if (global.get(\"module\").settingsGetValue(\"enableDataCollectionTheben\") !== true){\n    //node.warn(\"Data collection is not enabled\");\n    msg.statusCode = 500;\n    return msg;\n}\n\nlet data = flow.get('data');\n\nmsg.payload = data;\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 3020,
+        "y": 920,
+        "wires": [
+            [
+                "f5bd8f0055beaea2",
+                "df30f14250065a7e"
+            ]
+        ]
+    },
+    {
+        "id": "f8bbcf5aa16d4ba6",
+        "type": "http in",
+        "z": "eb3e4041.662fc8",
+        "g": "5e130b8de5a4c750",
+        "name": "",
+        "url": "/netdata/theben/sensors",
+        "method": "get",
+        "upload": false,
+        "swaggerDoc": "",
+        "x": 2800,
+        "y": 920,
+        "wires": [
+            [
+                "10dab0edc0339fd1",
+                "a87a7f4075b4cba3"
+            ]
+        ]
+    },
+    {
+        "id": "f5bd8f0055beaea2",
+        "type": "http response",
+        "z": "eb3e4041.662fc8",
+        "g": "5e130b8de5a4c750",
+        "name": "",
+        "statusCode": "",
+        "headers": {},
+        "x": 3170,
+        "y": 920,
+        "wires": []
+    },
+    {
+        "id": "7817409bf96899bd",
+        "type": "file",
+        "z": "eb3e4041.662fc8",
+        "g": "5e130b8de5a4c750",
+        "name": "sensors.chart.py",
+        "filename": "/tmp/sensors.chart.py",
+        "filenameType": "str",
+        "appendNewline": false,
+        "createDir": false,
+        "overwriteFile": "true",
+        "encoding": "none",
+        "x": 3280,
+        "y": 500,
+        "wires": [
+            [
+                "5d291acd980ca8eb"
+            ]
+        ]
+    },
+    {
+        "id": "5d291acd980ca8eb",
+        "type": "exec",
+        "z": "eb3e4041.662fc8",
+        "g": "5e130b8de5a4c750",
+        "command": "sudo mv /tmp/sensors.chart.py /usr/libexec/netdata/python.d/ && sudo chown root /usr/libexec/netdata/python.d/sensors.chart.py",
+        "addpay": "",
+        "append": "",
+        "useSpawn": "false",
+        "timer": "",
+        "winHide": false,
+        "oldrc": false,
+        "name": "Move sensors.chart.py",
+        "x": 3405,
+        "y": 500,
+        "wires": [
+            [
+                "42282aa15eed343e"
+            ],
+            [
+                "42282aa15eed343e"
+            ],
+            [
+                "42282aa15eed343e"
+            ]
+        ],
+        "l": false
+    },
+    {
+        "id": "42282aa15eed343e",
+        "type": "debug",
+        "z": "eb3e4041.662fc8",
+        "g": "5e130b8de5a4c750",
+        "name": "sensors.chart.py",
+        "active": false,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "true",
+        "targetType": "full",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 3485,
+        "y": 500,
+        "wires": [],
+        "l": false
+    },
+    {
+        "id": "75d031f40e33c444",
+        "type": "template",
+        "z": "eb3e4041.662fc8",
+        "g": "5e130b8de5a4c750",
+        "name": "sensors.conf",
+        "field": "payload",
+        "fieldType": "msg",
+        "format": "yaml",
+        "syntax": "mustache",
+        "template": "# netdata python.d.plugin configuration for sensors\n#\n# This file is in YaML format. Generally the format is:\n#\n# name: value\n#\n\n# ----------------------------------------------------------------------\n# Global Variables\n# These variables set the defaults for all JOBs, however each JOB\n# may define its own, overriding the defaults.\n\n# update_every sets the default data collection frequency.\n# If unset, the python.d.plugin default is used.\nupdate_every: 5\n\n# priority controls the order of charts at the netdata dashboard.\n# Lower numbers move the charts towards the top of the page.\n# If unset, the default for python.d.plugin is used.\n# priority: 60000\n\n# penalty indicates whether to apply penalty to update_every in case of failures.\n# Penalty will increase every 5 failed updates in a row. Maximum penalty is 10 minutes.\n# penalty: yes\n\n# autodetection_retry sets the job re-check interval in seconds.\n# The job is not deleted if check fails.\n# Attempts to start the job are made once every autodetection_retry.\n# This feature is disabled by default.\n# autodetection_retry: 0\n",
+        "output": "str",
+        "x": 3070,
+        "y": 560,
+        "wires": [
+            [
+                "ca4d493f8f78761c"
+            ]
+        ]
+    },
+    {
+        "id": "ca4d493f8f78761c",
+        "type": "file",
+        "z": "eb3e4041.662fc8",
+        "g": "5e130b8de5a4c750",
+        "name": "sensors.conf",
+        "filename": "/tmp/sensors.conf",
+        "filenameType": "str",
+        "appendNewline": true,
+        "createDir": false,
+        "overwriteFile": "false",
+        "encoding": "none",
+        "x": 3290,
+        "y": 560,
+        "wires": [
+            [
+                "e6f2af019ca72f95"
+            ]
+        ]
+    },
+    {
+        "id": "e6f2af019ca72f95",
+        "type": "exec",
+        "z": "eb3e4041.662fc8",
+        "g": "5e130b8de5a4c750",
+        "command": "sudo mkdir -p /etc/netdata/python.d && sudo mv /tmp/sensors.conf /etc/netdata/python.d && sudo chown root /etc/netdata/python.d/sensors.conf",
+        "addpay": "",
+        "append": "",
+        "useSpawn": "false",
+        "timer": "",
+        "winHide": false,
+        "oldrc": false,
+        "name": "Move sensors.conf",
+        "x": 3405,
+        "y": 560,
+        "wires": [
+            [
+                "6321924af531019e"
+            ],
+            [
+                "6321924af531019e"
+            ],
+            [
+                "6321924af531019e"
+            ]
+        ],
+        "l": false
+    },
+    {
+        "id": "6321924af531019e",
+        "type": "debug",
+        "z": "eb3e4041.662fc8",
+        "g": "5e130b8de5a4c750",
+        "name": "sensors.conf",
+        "active": false,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "true",
+        "targetType": "full",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 3485,
+        "y": 560,
+        "wires": [],
+        "l": false
+    },
+    {
+        "id": "142d22c1a0da1480",
+        "type": "exec",
+        "z": "eb3e4041.662fc8",
+        "g": "5e130b8de5a4c750",
+        "command": "sudo systemctl restart netdata",
+        "addpay": "",
+        "append": "",
+        "useSpawn": "false",
+        "timer": "",
+        "winHide": false,
+        "oldrc": false,
+        "name": "restart netdata",
+        "x": 3095,
+        "y": 620,
+        "wires": [
+            [
+                "669527cd3fd9e269"
+            ],
+            [
+                "669527cd3fd9e269"
+            ],
+            [
+                "669527cd3fd9e269"
+            ]
+        ],
+        "l": false
+    },
+    {
+        "id": "21611884ea1517a0",
+        "type": "delay",
+        "z": "eb3e4041.662fc8",
+        "g": "5e130b8de5a4c750",
+        "name": "",
+        "pauseType": "rate",
+        "timeout": "30",
+        "timeoutUnits": "seconds",
+        "rate": "1",
+        "nbRateUnits": "1",
+        "rateUnits": "minute",
+        "randomFirst": "1",
+        "randomLast": "5",
+        "randomUnits": "seconds",
+        "drop": true,
+        "allowrate": false,
+        "outputs": 1,
+        "x": 3015,
+        "y": 620,
+        "wires": [
+            [
+                "142d22c1a0da1480"
+            ]
+        ],
+        "l": false
+    },
+    {
+        "id": "4eb71666df5dc5a8",
+        "type": "http response",
+        "z": "eb3e4041.662fc8",
+        "g": "5e130b8de5a4c750",
+        "name": "",
+        "statusCode": "",
+        "headers": {},
+        "x": 3230,
+        "y": 1040,
+        "wires": []
+    },
+    {
+        "id": "2a520d808bea8174",
+        "type": "function",
+        "z": "eb3e4041.662fc8",
+        "g": "5e130b8de5a4c750",
+        "name": "Build internal device list",
+        "func": "var module = global.get(\"module\");\nlet lang = module.settingsGetValue(\"msgLang\");\nlet liveDataPoints = module.settingsGetValue(\"liveDataPoints\");\nvar data = [];\n\nif (global.get(\"module\").settingsGetValue(\"msgGateway\") !== 'theben') {\n    node.warn(\"Data collection is restricted to Theben Gateways only.\");\n    return;\n}\n\nif (module.settingsGetValue(\"enableDataCollectionTheben\") !== true){\n    node.warn(\"Data collection is disabled\");\n    return;\n}\nnode.warn(\"Build internal device list\")\n\nif(liveDataPoints !== undefined){\n    for (let j = 0; j < liveDataPoints.length; ++j )\n    {\n        let array = {};\n        array['zone'] = liveDataPoints[j].zone;        \n        array['object'] = liveDataPoints[j].object;\n        array['unit'] = liveDataPoints[j].unit || '';\n        array['value'] = '';\n        array['datapoint'] = liveDataPoints[j].datapoint;\n        data.push(array);\n    }\n}\n\nnode.warn(\"You have \"+data.length+\" datapoints for logging\");\n\nflow.set('data',data);\n\nif(msg.hardreset!==undefined){\n    node.warn(\"Hard reset - recreate Netdata files\");\n    msg.payload = data;    \n    return [msg, null];\n} else {\n    node.warn(\"Soft reset - restart Netdata\");\n    return [null, msg];\n}",
+        "outputs": 2,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 2855,
+        "y": 540,
+        "wires": [
+            [
+                "7bed0d53379e65b8"
+            ],
+            [
+                "21611884ea1517a0"
+            ]
+        ],
+        "outputLabels": [
+            "Hard reset",
+            "Soft reset"
+        ],
+        "l": false
+    },
+    {
+        "id": "7bed0d53379e65b8",
+        "type": "switch",
+        "z": "eb3e4041.662fc8",
+        "g": "5e130b8de5a4c750",
+        "name": "check if data is not null",
+        "property": "payload",
+        "propertyType": "msg",
+        "rules": [
+            {
+                "t": "nnull"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 1,
+        "x": 2925,
+        "y": 500,
+        "wires": [
+            [
+                "3b2985eed8c65143",
+                "75d031f40e33c444",
+                "21611884ea1517a0"
+            ]
+        ],
+        "l": false
+    },
+    {
+        "id": "2c54138f50ccf5ea",
+        "type": "comment",
+        "z": "eb3e4041.662fc8",
+        "g": "5e130b8de5a4c750",
+        "name": "Netdata - readme",
+        "info": "# Automatic logging and presentation of Theben LX WeatherStation sensors\nThe automatic data logging and presentation is restricted to Theben Gateways only.\nSetup:\n1. Optional: Copy this group to a new Tab (if you make changes and don't want it be overwritten on next update!): Right click on the group border, Select 'Copy selected nodes', Paste in new Tab\n1. In the 'Enable data collection?' blue node: \n  - Change the value to true \n  - Check the Inject once after 10 sec \n1. Save (Deploy)\n1. Select the 'HARD reset' to recreat charts, wait a bit \n1. Open Netdata Dashboard from Aragon menu 'Extras' \n  - Look for 'Sensors' in the menu to the right, bottom\n \n## Data Collection Process\nData collection operates on an event-driven based on the BAOS WebSocket protocol. \nUpon triggering by specific events, data values are captured and stored locally within a flow \nvariable, serving as a temporary cache.\n\nSeparately, and irrespective of the initial data collection phase, Netdata periodically accesses \nthis cached data by querying the flow variable. \nThis approach ensures that the most recent data values are readily available for processing.\n\n### Considerations on Data Collection Frequency\nNetdata is set up to gather data at intervals of 5 seconds. Any updates that occur more frequently \nthan this 5-second window will not be captured.\n",
+        "x": 2760,
+        "y": 380,
+        "wires": []
+    },
+    {
+        "id": "b2fe19147486bbb0",
+        "type": "debug",
+        "z": "eb3e4041.662fc8",
+        "g": "5e130b8de5a4c750",
+        "name": "debug 44",
+        "active": false,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "req.params.datapoint",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 3015,
+        "y": 1080,
+        "wires": [],
+        "l": false
+    },
+    {
+        "id": "0ff1f52620012bda",
+        "type": "debug",
+        "z": "eb3e4041.662fc8",
+        "g": "5e130b8de5a4c750",
+        "name": "debug 45",
+        "active": false,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 3195,
+        "y": 1080,
+        "wires": [],
+        "l": false
+    },
+    {
+        "id": "593b8c48069e5a84",
+        "type": "inject",
+        "z": "eb3e4041.662fc8",
+        "g": "5e130b8de5a4c750",
+        "name": "SOFT reset & Start-up",
+        "props": [],
+        "repeat": "",
+        "crontab": "",
+        "once": true,
+        "onceDelay": "20",
+        "topic": "",
+        "x": 2725,
+        "y": 540,
+        "wires": [
+            [
+                "b687d216389703d8"
+            ]
+        ],
+        "l": false
+    },
+    {
+        "id": "73a35dad5eceb1d0",
+        "type": "comment",
+        "z": "eb3e4041.662fc8",
+        "g": "5e130b8de5a4c750",
+        "name": "SOFT reset",
+        "info": "Recreates internal data and Restarts Netdata ",
+        "x": 2750,
+        "y": 500,
+        "wires": []
+    },
+    {
+        "id": "fe5232969603d65a",
+        "type": "comment",
+        "z": "eb3e4041.662fc8",
+        "g": "5e130b8de5a4c750",
+        "name": "Netdata query end-point get value",
+        "info": "",
+        "x": 2820,
+        "y": 1000,
+        "wires": []
+    },
+    {
+        "id": "b687d216389703d8",
+        "type": "junction",
+        "z": "eb3e4041.662fc8",
+        "g": "5e130b8de5a4c750",
+        "x": 2800,
+        "y": 540,
+        "wires": [
+            [
+                "2a520d808bea8174"
+            ]
+        ]
+    },
+    {
+        "id": "9f31b8863fa40f8c",
+        "type": "comment",
+        "z": "eb3e4041.662fc8",
+        "g": "5e130b8de5a4c750",
+        "name": "History",
+        "info": "2025-04-25:\n - Removed stand-alone sensors.html \n2024-11-21:\n - Enable BAOS WebSocket server for Theben GW\n - Adapted for Netdata v2\n - Restored sensors.html chart\n2024-10-10:\n- Refactored the integration of Theben Weather data collection to be compatible with the new Netdata plugin framework.\n2024-09-05:\n- Disabled group (incompatible with the new Netdata plugin framework)\n2024-03-29:\n- First version",
+        "x": 2930,
+        "y": 380,
+        "wires": []
+    },
+    {
+        "id": "44838e11d050af69",
+        "type": "function",
+        "z": "eb3e4041.662fc8",
+        "g": "5e130b8de5a4c750",
+        "name": "update data",
+        "func": "if (global.get(\"module\").settingsGetValue(\"enableDataCollectionTheben\") !== true){\n    return;\n}\n\n// Retrieve the flow variable 'data'\nlet flowData = flow.get(\"data\") || [];\n\n// Iterate over each element in msg.data\nmsg.data.forEach(dataElement => {\n    // Find the corresponding object in flowData by matching the 'datapoint' with 'id' from msg.data\n    let foundObject = flowData.find(flowElement => flowElement.datapoint === dataElement.id);\n\n    // If a matching object is found, update or add the 'value' property\n    if (foundObject) {\n        foundObject.value = dataElement.value;\n    } else {\n        // If no matching object is found, you might want to handle this case as well,\n        // for example, by logging a warning or adding a new object to flowData.\n        // This part is optional and depends on your specific requirements.\n        node.warn(`No matching datapoint found for id: ${dataElement.id}`);\n    }\n});\n\n// Update the flow variable 'data' with the modified array\nflow.set(\"data\", flowData);\n\n// Optionally, return the updated msg object or perform other actions\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 2830,
+        "y": 820,
+        "wires": [
+            [
+                "e60ee237eda0374a"
+            ]
+        ]
+    },
+    {
+        "id": "e60ee237eda0374a",
+        "type": "debug",
+        "z": "eb3e4041.662fc8",
+        "g": "5e130b8de5a4c750",
+        "name": "datapoint update",
+        "active": false,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "msg.data[0].role & \": \" & msg.data[0].value",
+        "targetType": "jsonata",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 2955,
+        "y": 820,
+        "wires": [],
+        "l": false
+    },
+    {
+        "id": "0c94daecc2925d40",
+        "type": "comment",
+        "z": "eb3e4041.662fc8",
+        "g": "5e130b8de5a4c750",
+        "name": "Save data point value to cache",
+        "info": "\n",
+        "x": 2810,
+        "y": 780,
+        "wires": []
+    },
+    {
+        "id": "538f9818a7862cd0",
+        "type": "link in",
+        "z": "eb3e4041.662fc8",
+        "g": "5e130b8de5a4c750",
+        "name": "LIVE-DATAPOINT-EVENT IN (API)",
+        "links": [
+            "8d93551727025bdb"
+        ],
+        "x": 2695,
+        "y": 820,
+        "wires": [
+            [
+                "44838e11d050af69"
+            ]
+        ]
+    },
+    {
+        "id": "a81e96e40216fff5",
+        "type": "comment",
+        "z": "eb3e4041.662fc8",
+        "g": "5e130b8de5a4c750",
+        "name": "Netdata query end-point all data points",
+        "info": "",
+        "x": 2830,
+        "y": 880,
+        "wires": []
+    },
+    {
+        "id": "a87a7f4075b4cba3",
+        "type": "debug",
+        "z": "eb3e4041.662fc8",
+        "g": "5e130b8de5a4c750",
+        "name": "/netdata/theben/sensors",
+        "active": false,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "true",
+        "targetType": "full",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 2975,
+        "y": 960,
+        "wires": [],
+        "l": false
+    },
+    {
+        "id": "df30f14250065a7e",
+        "type": "debug",
+        "z": "eb3e4041.662fc8",
+        "g": "5e130b8de5a4c750",
+        "name": "sensors",
+        "active": false,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 3145,
+        "y": 960,
+        "wires": [],
+        "l": false
+    },
+    {
+        "id": "2cec8c1b68660390",
+        "type": "function",
+        "z": "eb3e4041.662fc8",
+        "g": "5e130b8de5a4c750",
+        "name": "save",
+        "func": "var enableDataCollection = msg.payload;\nglobal.get(\"module\").settingsSetValue(\"enableDataCollectionTheben\", enableDataCollection);\nif(enableDataCollection){\n    if(global.get(\"module\").settingsGetValue(\"msgGateway\") === 'theben'){    \n        msg.payload = \"sudo systemctl start baos-websocket\"\n    }\n} else {\n    msg.payload = \"sudo systemctl stop baos-websocket\"\n}\n\nif(enableDataCollection && global.get(\"module\").settingsGetValue(\"msgGateway\") !== 'theben'){\n    global.get(\"module\").settingsSetValue(\"enableDataCollectionTheben\", false);\n    node.warn(\"Data collection is restricted to Theben Gateway.\");\n}\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 2965,
+        "y": 420,
+        "wires": [
+            [
+                "3ba5813cc440ec86"
+            ]
+        ],
+        "l": false
+    },
+    {
+        "id": "123ccc64758010bf",
+        "type": "inject",
+        "z": "eb3e4041.662fc8",
+        "g": "5e130b8de5a4c750",
+        "name": "Enable data collection?",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": true,
+        "onceDelay": "10",
+        "topic": "",
+        "payload": "false",
+        "payloadType": "bool",
+        "x": 2810,
+        "y": 420,
+        "wires": [
+            [
+                "2cec8c1b68660390"
+            ]
+        ]
+    },
+    {
+        "id": "167b8eb7b3b54475",
+        "type": "debug",
+        "z": "eb3e4041.662fc8",
+        "g": "5e130b8de5a4c750",
+        "name": "start/stop baos-websocket service",
+        "active": false,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 3155,
+        "y": 420,
+        "wires": [],
+        "l": false
+    },
+    {
+        "id": "e83ee51dc7c6116d",
+        "type": "exec",
+        "z": "eb3e4041.662fc8",
+        "g": "5e130b8de5a4c750",
+        "command": "",
+        "addpay": "payload",
+        "append": "",
+        "useSpawn": "false",
+        "timer": "",
+        "winHide": false,
+        "oldrc": false,
+        "name": "start/stop baos-websocket service",
+        "x": 3085,
+        "y": 420,
+        "wires": [
+            [
+                "167b8eb7b3b54475"
+            ],
+            [
+                "167b8eb7b3b54475"
+            ],
+            [
+                "167b8eb7b3b54475"
+            ]
+        ],
+        "l": false
+    },
+    {
+        "id": "3ba5813cc440ec86",
+        "type": "delay",
+        "z": "eb3e4041.662fc8",
+        "g": "5e130b8de5a4c750",
+        "name": "",
+        "pauseType": "rate",
+        "timeout": "30",
+        "timeoutUnits": "seconds",
+        "rate": "1",
+        "nbRateUnits": "30",
+        "rateUnits": "second",
+        "randomFirst": "1",
+        "randomLast": "5",
+        "randomUnits": "seconds",
+        "drop": false,
+        "allowrate": false,
+        "outputs": 1,
+        "x": 3025,
+        "y": 420,
+        "wires": [
+            [
+                "e83ee51dc7c6116d"
+            ]
+        ],
+        "l": false
+    },
+    {
+        "id": "746918ffc11ddc23",
+        "type": "inject",
+        "z": "eb3e4041.662fc8",
+        "g": "5e130b8de5a4c750",
+        "name": "ON",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "true",
+        "payloadType": "bool",
+        "x": 3310,
+        "y": 920,
+        "wires": [
+            [
+                "cf3d9059c2b2b844"
+            ]
+        ]
+    },
+    {
+        "id": "cf3d9059c2b2b844",
+        "type": "change",
+        "z": "eb3e4041.662fc8",
+        "g": "5e130b8de5a4c750",
+        "name": "SET DEBUG BAOS WS",
+        "rules": [
+            {
+                "t": "set",
+                "p": "debugBaosWS",
+                "pt": "global",
+                "to": "payload",
+                "tot": "msg"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 3405,
+        "y": 960,
+        "wires": [
+            [
+                "d1ed5d076a45f70a"
+            ]
+        ],
+        "l": false
+    },
+    {
+        "id": "d1ed5d076a45f70a",
+        "type": "link out",
+        "z": "eb3e4041.662fc8",
+        "g": "5e130b8de5a4c750",
+        "name": "DEBUG IN",
+        "links": [
+            "f8905f4a.cff4b8"
+        ],
+        "x": 3465,
+        "y": 960,
+        "wires": []
+    },
+    {
+        "id": "aa725c4db9545fbb",
+        "type": "inject",
+        "z": "eb3e4041.662fc8",
+        "g": "5e130b8de5a4c750",
+        "name": "OFF",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "false",
+        "payloadType": "bool",
+        "x": 3310,
+        "y": 960,
+        "wires": [
+            [
+                "cf3d9059c2b2b844"
+            ]
+        ]
+    },
+    {
+        "id": "79225ea17303730d",
+        "type": "comment",
+        "z": "eb3e4041.662fc8",
+        "g": "5e130b8de5a4c750",
+        "name": "DEBUG BAOS WS",
+        "info": "",
+        "x": 3330,
+        "y": 880,
+        "wires": []
+    },
+    {
+        "id": "503aa8888bdef116",
+        "type": "inject",
+        "z": "eb3e4041.662fc8",
+        "g": "5e130b8de5a4c750",
+        "name": "HARD reset (recreat charts)",
+        "props": [
+            {
+                "p": "hardreset",
+                "v": "true",
+                "vt": "bool"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": "120",
+        "topic": "",
+        "x": 2735,
+        "y": 700,
+        "wires": [
+            [
+                "0f30ec52ec57859e"
+            ]
+        ],
+        "l": false
+    },
+    {
+        "id": "454cf0c0c5fad1fd",
+        "type": "comment",
+        "z": "eb3e4041.662fc8",
+        "g": "5e130b8de5a4c750",
+        "name": "HARD reset",
+        "info": "Recreates internal data, charts and Restarts Netdata ",
+        "x": 2750,
+        "y": 660,
+        "wires": []
+    },
+    {
+        "id": "67d7c0821a8e516b",
+        "type": "exec",
+        "z": "eb3e4041.662fc8",
+        "g": "5e130b8de5a4c750",
+        "command": "sudo sed -i 's/sensors: no/sensors: yes/' /usr/lib/netdata/conf.d/python.d.conf",
+        "addpay": "",
+        "append": "",
+        "useSpawn": "false",
+        "timer": "",
+        "winHide": false,
+        "oldrc": false,
+        "name": "Activate sensors python plugin",
+        "x": 2855,
+        "y": 720,
+        "wires": [
+            [],
+            [],
+            []
+        ],
+        "l": false
+    },
+    {
+        "id": "0f30ec52ec57859e",
+        "type": "function",
+        "z": "eb3e4041.662fc8",
+        "g": "5e130b8de5a4c750",
+        "name": "data collection enabled?",
+        "func": "if (global.get(\"module\").settingsGetValue(\"msgGateway\") !== 'theben') {\n    node.warn(\"Data collection is restricted to Theben Gateway.\");\n    return;\n}\n\nif (global.get(\"module\").settingsGetValue(\"enableDataCollectionTheben\")){\n    return msg;\n} else {\n    node.warn(\"Data collection is disabled\");\n}\n\n",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 2795,
+        "y": 700,
+        "wires": [
+            [
+                "67d7c0821a8e516b",
+                "d43b7528a19d9980",
+                "dff5aad16a3f77f7"
+            ]
+        ],
+        "l": false
+    },
+    {
+        "id": "d43b7528a19d9980",
+        "type": "exec",
+        "z": "eb3e4041.662fc8",
+        "g": "5e130b8de5a4c750",
+        "command": "sudo sed -i 's/^#  sensors: yes/  sensors: no/' /usr/lib/netdata/conf.d/go.d.conf",
+        "addpay": "",
+        "append": "",
+        "useSpawn": "false",
+        "timer": "",
+        "winHide": false,
+        "oldrc": false,
+        "name": "Deactivate sensors go plugin",
+        "x": 2855,
+        "y": 670,
+        "wires": [
+            [],
+            [],
+            []
+        ],
+        "l": false
+    },
+    {
+        "id": "dff5aad16a3f77f7",
+        "type": "delay",
+        "z": "eb3e4041.662fc8",
+        "g": "5e130b8de5a4c750",
+        "name": "",
+        "pauseType": "delay",
+        "timeout": "3",
+        "timeoutUnits": "seconds",
+        "rate": "1",
+        "nbRateUnits": "1",
+        "rateUnits": "second",
+        "randomFirst": "1",
+        "randomLast": "5",
+        "randomUnits": "seconds",
+        "drop": false,
+        "allowrate": false,
+        "outputs": 1,
+        "x": 2855,
+        "y": 620,
+        "wires": [
+            [
+                "b687d216389703d8"
+            ]
+        ],
+        "l": false
+    },
+    {
+        "id": "2e6051a42192f894",
+        "type": "function",
+        "z": "eb3e4041.662fc8",
+        "g": "5e130b8de5a4c750",
+        "name": "Update flowdata if needed",
+        "func": "let liveDataPoints = global.get(\"module\").settingsGetValue(\"liveDataPoints\");\nlet flowData = flow.get(\"data\") || [];\nlet updateFlowData = false;\nif (flowData.length === 0 && liveDataPoints !== undefined){\n    updateFlowData = true;\n    node.warn(\"Flowdata empty, Build internal device list\")  \n}\nelse if (liveDataPoints !== undefined && liveDataPoints.length != flowData.length ){\n    updateFlowData = true;\n    node.warn(\"Flowdata and liveData different, Build internal device list\")  \n}\n\nif (updateFlowData){\n    let data = [];      \n    for (let j = 0; j < liveDataPoints.length; ++j )\n    {\n        let array = {};\n        array['zone'] = liveDataPoints[j].zone;        \n        array['object'] = liveDataPoints[j].object;\n        array['unit'] = liveDataPoints[j].unit || '';\n        array['value'] = '';\n        array['datapoint'] = liveDataPoints[j].datapoint;\n        data.push(array);\n    }\n    node.warn(\"You have \"+data.length+\" datapoints for logging\");\n    flow.set('data',data);\n}\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 3170,
+        "y": 700,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "5aabb2ee177d34a3",
+        "type": "inject",
+        "z": "eb3e4041.662fc8",
+        "g": "5e130b8de5a4c750",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "60",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 3015,
+        "y": 700,
+        "wires": [
+            [
+                "2e6051a42192f894"
+            ]
+        ],
+        "l": false
+    }
+]
